@@ -33,7 +33,7 @@ pipewire-vircam = { version = "=0.7.1", optional = true }
 # Already in the tree through rustls: no new crate/version. The per-PC key
 # generation/signing API usage still needs review independently of TLS.
 ring = "=0.17.14"
-serde = { version = "=1.0.229", features = ["derive"] }
+serde = { version = "=1.0.230", features = ["derive"] }
 serde_json = "=1.0.154"
 rusb = "=0.9.4"
 rustls = { version = "=0.23.46", default-features = false, features = ["std", "ring"] }
